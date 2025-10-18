@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_height="match_parent"
+	android:layout_width="match_parent"
+	android:background="#FFFFFF">
+
+	<Button
+		android:layout_height="60dp"
+		android:text="change fart"
+		android:layout_width="wrap_content"
+		android:layout_centerHorizontal="true"
+		android:id="@+id/mainButton2"
+		android:textColor="#532929"
+		android:onClick="other"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_alignParentBottom="true"/>
+
+	<Button
+		android:layout_height="60dp"
+		android:text="more sound apps"
+		android:layout_width="wrap_content"
+		android:layout_toRightOf="@id/mainButton2"
+		android:layout_alignParentRight="true"
+		android:textColor="#00FF00"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_alignParentBottom="true"/>
+
+	<Button
+		android:layout_height="60dp"
+		android:text="Flondy Dev."
+		android:layout_width="wrap_content"
+		android:layout_toLeftOf="@id/mainButton2"
+		android:layout_alignParentLeft="true"
+		android:onClick="dev"
+		android:textColor="#00FF00"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_alignParentBottom="true"/>
+
+	<Button
+	    android:id="@+id/furzButton"
+	    android:layout_width="match_parent"
+	    android:layout_height="match_parent"
+	    android:layout_above="@id/mainButton2"
+	    android:background="@drawable/furzkissen"
+	    android:onClick="fart" />
+
+</RelativeLayout>
+
